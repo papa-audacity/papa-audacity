@@ -19,5 +19,8 @@ i really like papa audacity
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=vzgpx8tp7y9k6oz1phsz2akt7&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&bar_color=53b14f&bar_color_cover=false">
   </a>
 
-  <div align="center"> 
-    <img width="353" height="158" alt="audacity-gta-6" src="https://github.com/user-attachments/assets/69a227d0-0173-4dfd-8188-e96be09026e6" />
+   
+
+<a href="https://rentry.co/dacitycoin" target="_blank">rentry</a>     
+  <div align="center">
+            
